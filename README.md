@@ -157,6 +157,15 @@ A product may depend on a service.
 
 A service must not depend on a product
 
+## VoiceForge integration (draft, not deployed)
+
+An opt-in, server-authenticated VoiceForge API contract has been proposed:
+
+- `GET /voiceforge/api/v1/voices`
+- `POST /voiceforge/api/v1/generate`
+
+The routes remain disabled until an authenticated upstream adapter, verified network path, private secrets, and a server-side VoiceForge client have passed deployment checks. The existing `/tts/speak` route to EmberVox is unchanged. See [VoiceForge Gateway integration and rollout gates](docs/VOICEFORGE-GATEWAY-INTEGRATION.md).
+
 ## Shared Reaper account provisioning
 
 See [REAPER-ONBOARDING.md](REAPER-ONBOARDING.md) for the customer-owned workbook
