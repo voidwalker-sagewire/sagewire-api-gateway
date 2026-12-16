@@ -6,8 +6,10 @@ from flask import Flask, Response, jsonify, request
 import requests
 
 import reaper_onboarding as reaper
+import voiceforge_gateway as voiceforge
 
 app = Flask(__name__)
+voiceforge.register_routes(app)
 
 GATEWAY_VERSION = "1.2.0"
 REQUEST_TIMEOUT_SECONDS = float(
